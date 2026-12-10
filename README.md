@@ -4,7 +4,7 @@
 
 <!-- <h1 align="center">Farhan (Aan)</h3> -->
 
-<h6 align="left">A CS student passionate about software engineering. I care about system design, clean architecture, and the code nobody had to write. I build end-to-end web apps: map the system, shape the API, polish the UI, then run the whole workflow on heavy prompts.</h6>
+<h4 align="left">A CS student passionate about software engineering. I care about system design, clean architecture, and the code nobody had to write. I build end-to-end web apps: map the system, shape the API, polish the UI, then run the whole workflow on heavy prompts.</h4>
 
 <!-- <p align="center">
   <a href="https://skillicons.dev">
